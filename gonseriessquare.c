@@ -1,0 +1,12 @@
+#include <stdio.h>
+int main()
+{
+    int i,sum=1,n;
+    scanf("%d",&n);
+    for(i=2;i<=n;i=i+2)//2^2x4^2x6^2.....xn^2=?
+    {
+        sum=sum*i*i;
+
+    }
+    printf("%d",sum);
+}
