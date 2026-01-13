@@ -8,11 +8,12 @@ int main()
     if(i==6)
     {
     
-        continue;//skip if inside number 
+        continue; //skip if inside number 
 
     }
     printf("%d",i);
    }
 
 }
-//output 1 2 3 4 5 
+
+   //output    1 2 3 4 5 
